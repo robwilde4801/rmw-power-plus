@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="RMW Power Plus — Robert's owner-operated electrical business in Halls Head since 2007. Old-school electrical contractor since 1979 — licensed in Victoria until 2007, now in Halls Head and Mandurah, WA, holding WA Contractor Licence 8573, fully insured. 24-hour service, 7 days a week, including out-of-hours emergency work and Western Power restorations and shutdowns. Call Rob on 0417 399 929." />
+<link rel="icon" href="data:," />
+<title>RMW Power Plus — Electrician, Mandurah &amp; Halls Head | Contractor Since 1979 · WA Licence 8573</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#ffffff;
+    --bg-soft:#f3f3ef;
+    --bg-dark:#15181c;
+    --bg-dark-2:#1d2126;
+    --ink:#171a1e;
+    --ink-2:#3f464e;
+    --muted:#6b737c;
+    --line:#e3e3dc;
+    --amber:#e9a100;
+    --amber-dark:#b97e00;
+    --amber-soft:#fdf3d7;
+    --card:#ffffff;
+    --on-dark:#f4f4f0;
+    --on-dark-2:#c8cdd3;
+    --radius:14px;
+    --max:1120px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#121418;
+      --bg-soft:#191c20;
+      --bg-dark:#0c0e10;
+      --bg-dark-2:#171a1e;
+      --ink:#f2f2ee;
+      --ink-2:#d4d8dd;
+      --muted:#9aa3ac;
+      --line:#2a2e34;
+      --amber:#f2b41a;
+      --amber-dark:#f2b41a;
+      --amber-soft:#2b2410;
+      --card:#1a1d21;
+      --on-dark:#f4f4f0;
+      --on-dark-2:#c8cdd3;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+  body{margin:0;font-family:"Barlow",system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+  h1,h2,h3{font-family:"Barlow Condensed","Barlow",sans-serif;line-height:.95;letter-spacing:.01em;margin:0;text-transform:uppercase}
+  h2{font-size:clamp(2rem,4.5vw,3rem);font-weight:700}
+  h3{font-size:1.35rem;font-weight:600;letter-spacing:.02em}
+  p{margin:0}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:.75rem 1.35rem;border-radius:999px;font-weight:700;font-size:1rem;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s ease, background .15s ease}
+  .btn:active{transform:scale(.98)}
+  .btn-amber{background:var(--amber);color:#171300;border-color:var(--amber)}
+  .btn-amber:hover{background:#f5b81e}
+  .btn-ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+  .btn-ghost-light{background:transparent;color:var(--on-dark);border-color:rgba(255,255,255,.45)}
+  .btn-ghost-light:hover{border-color:#fff}
+
+  /* Header */
+  .site-header{position:sticky;top:0;z-index:50;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+  .brand{display:flex;align-items:center;gap:.65rem;text-decoration:none;min-height:48px}
+  .brand-logo{display:block;background:#fff;border:1px solid var(--line);border-radius:10px;padding:5px 10px;line-height:0}
+  .brand-logo img{height:44px;width:auto}
+  @media(min-width:860px){ .brand-logo img{height:50px} }
+  .brand-name{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:1.45rem;letter-spacing:.04em;line-height:1;text-transform:uppercase}
+  .brand-name span{color:var(--amber-dark)}
+  .main-nav{display:none;gap:.25rem}
+  .main-nav a{text-decoration:none;font-weight:600;font-size:.98rem;padding:.65rem .8rem;border-radius:8px;min-height:44px;display:inline-flex;align-items:center}
+  .main-nav a:hover{background:var(--bg-soft)}
+  .header-cta{display:none}
+  .menu-btn{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+  .mobile-nav{display:none;border-top:1px solid var(--line);padding:.5rem 20px 1rem}
+  .mobile-nav.open{display:block}
+  .mobile-nav a{display:flex;align-items:center;min-height:48px;text-decoration:none;font-weight:600;border-bottom:1px solid var(--line)}
+  .mobile-nav a:last-child{border-bottom:none}
+  @media(min-width:860px){ .main-nav{display:flex} .header-cta{display:inline-flex} .menu-btn{display:none} .mobile-nav{display:none!important} }
+
+  /* Hero */
+  .hero{padding:2.75rem 0 0}
+  .hero-grid{display:grid;gap:2rem}
+  @media(min-width:920px){ .hero-grid{grid-template-columns:1.05fr .95fr;align-items:center;gap:3rem} .hero{padding:3.5rem 0 0} }
+  .status-pill{display:inline-flex;align-items:center;gap:.5rem;background:var(--amber-soft);border:1px solid color-mix(in srgb, var(--amber) 45%, transparent);color:var(--ink);font-weight:700;font-size:.88rem;padding:.45rem .8rem;border-radius:999px;margin-bottom:1.1rem}
+  .status-dot{width:9px;height:9px;border-radius:50%;background:#2e9e4f;flex:none}
+  .hero h1{font-size:clamp(2.9rem,7.5vw,5.1rem);font-weight:700}
+  .hero h1 em{font-style:normal;color:var(--amber-dark)}
+  .hero-lede{font-size:1.18rem;color:var(--ink-2);margin-top:1.1rem;max-width:34rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+  .hero-points{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;margin-top:1.5rem;color:var(--ink-2);font-weight:600;font-size:.96rem}
+  .hero-points li{list-style:none;display:flex;gap:.45rem;align-items:center}
+  .hero-points{padding:0}
+  .hero-points svg{color:var(--amber-dark);flex:none}
+  .hero-photo{position:relative}
+  .hero-photo img{width:100%;height:100%;min-height:320px;object-fit:cover;border-radius:18px;aspect-ratio:4/3.1}
+  .hero-card{position:absolute;left:14px;right:14px;bottom:14px;background:var(--bg-dark);color:var(--on-dark);border-radius:12px;padding:1rem 1.1rem;display:flex;gap:.9rem;align-items:flex-start}
+  .hero-card strong{display:block;font-family:"Barlow Condensed",sans-serif;font-size:1.2rem;letter-spacing:.03em;text-transform:uppercase}
+  .hero-card p{color:var(--on-dark-2);font-size:.94rem}
+  .hero-card .bolt{color:var(--amber);flex:none;margin-top:2px}
+
+  /* Trust strip */
+  .trust{margin-top:2.75rem;background:var(--bg-dark);color:var(--on-dark)}
+  .trust-inner{display:grid;grid-template-columns:repeat(2,1fr)}
+  @media(min-width:820px){ .trust-inner{grid-template-columns:repeat(4,1fr)} }
+  .trust-item{padding:1.25rem 1.1rem;border-left:1px solid rgba(255,255,255,.12)}
+  .trust-item:first-child{border-left:none}
+  @media(max-width:819px){ .trust-item:nth-child(3){border-left:none} .trust-item{border-top:1px solid rgba(255,255,255,.12)} .trust-item:nth-child(-n+2){border-top:none} }
+  .trust-item b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:1.55rem;letter-spacing:.02em;text-transform:uppercase;color:#fff}
+  .trust-item b i{font-style:normal;color:var(--amber)}
+  .trust-item span{color:var(--on-dark-2);font-size:.92rem}
+
+  section{padding:3.75rem 0}
+  .section-head{max-width:42rem;margin-bottom:2rem}
+  .section-head p{color:var(--ink-2);margin-top:.7rem;font-size:1.05rem}
+  .kicker{font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;color:var(--amber-dark);margin-bottom:.6rem;display:block}
+
+  /* Services */
+  .services{background:var(--bg-soft)}
+  .service-list{border-top:2px solid var(--ink)}
+  .service-row{display:grid;gap:.35rem;padding:1.35rem .25rem;border-bottom:1px solid var(--line)}
+  @media(min-width:760px){ .service-row{grid-template-columns:64px 240px 1fr;gap:1.25rem;align-items:start;padding:1.6rem .25rem} }
+  .service-num{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:1.6rem;color:var(--amber-dark);line-height:1}
+  .service-row p{color:var(--ink-2);max-width:38rem}
+  .service-row h3{font-size:1.5rem}
+
+  /* About */
+  .about-grid{display:grid;gap:2rem}
+  @media(min-width:920px){ .about-grid{grid-template-columns:.95fr 1.05fr;gap:3rem;align-items:center} }
+  .about-photo img{border-radius:18px;width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+  .about-copy p{color:var(--ink-2);margin-top:1rem}
+  .about-copy p strong{color:var(--ink)}
+  .about-list{margin:1.4rem 0 0;padding:0;display:grid;gap:.6rem}
+  .about-list li{list-style:none;display:flex;gap:.6rem;align-items:flex-start;font-weight:600}
+  .about-list svg{color:var(--amber-dark);flex:none;margin-top:4px}
+
+  /* How it works */
+  .how{background:var(--bg-dark);color:var(--on-dark)}
+  .how .section-head p{color:var(--on-dark-2)}
+  .how .kicker{color:var(--amber)}
+  .steps{display:grid;gap:1rem}
+  @media(min-width:820px){ .steps{grid-template-columns:repeat(3,1fr)} }
+  .step{background:var(--bg-dark-2);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);padding:1.5rem}
+  .step-num{font-family:"Barlow Condensed",sans-serif;font-size:2.4rem;font-weight:700;color:var(--amber);line-height:1}
+  .step h3{color:#fff;margin-top:.6rem;font-size:1.45rem}
+  .step p{color:var(--on-dark-2);margin-top:.5rem;font-size:.98rem}
+
+  /* Area */
+  .area-grid{display:grid;gap:2rem}
+  @media(min-width:920px){ .area-grid{grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center} }
+  .area-photo img{border-radius:18px;width:100%;object-fit:cover;aspect-ratio:16/10}
+  .area-photo figcaption{color:var(--muted);font-size:.85rem;margin-top:.5rem}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem;padding:0}
+  .chips li{list-style:none;border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:.5rem .9rem;font-weight:600;font-size:.95rem;min-height:40px;display:inline-flex;align-items:center}
+  .chips li.core{border-color:var(--amber);background:var(--amber-soft)}
+
+  /* Contact */
+  .contact{background:var(--bg-soft)}
+  .contact-grid{display:grid;gap:2rem}
+  @media(min-width:920px){ .contact-grid{grid-template-columns:.9fr 1.1fr;gap:3rem;align-items:start} }
+  .contact-direct{display:grid;gap:1rem;margin-top:1.5rem}
+  .direct-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem}
+  .direct-card span{display:block;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .direct-card a{font-size:1.25rem;font-weight:700;text-decoration:none;word-break:break-all}
+  .direct-card a:hover{text-decoration:underline}
+  .direct-card p{color:var(--ink-2);font-size:.95rem;margin-top:.25rem}
+  .member-badge{background:#fff;border:1px solid var(--line);border-radius:10px;padding:.8rem .95rem;margin-top:1rem}
+  .member-badge img{width:100%;max-width:250px;height:auto}
+  .member-badge figcaption{color:#5a636d;font-size:.85rem;margin-top:.45rem}
+  .about-badge{max-width:300px;margin-top:1.5rem}
+  .about-badge img{max-width:270px}
+  form.enquiry{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.5rem}
+  form.enquiry h3{font-size:1.6rem;margin-bottom:.35rem}
+  form.enquiry>p{color:var(--ink-2);font-size:.97rem;margin-bottom:1.2rem}
+  .field{margin-bottom:1rem}
+  .field label{display:block;font-weight:700;font-size:.92rem;margin-bottom:.35rem}
+  .field input,.field select,.field textarea{width:100%;font:inherit;font-size:1rem;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:.7rem .85rem;min-height:48px}
+  .field textarea{min-height:110px;resize:vertical}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:3px solid color-mix(in srgb, var(--amber) 55%, transparent);border-color:var(--amber-dark)}
+  .form-row{display:grid;gap:1rem}
+  @media(min-width:560px){ .form-row{grid-template-columns:1fr 1fr} .form-row .field{margin-bottom:1rem} }
+  .form-note{font-size:.88rem;color:var(--muted);margin-top:.8rem}
+
+  /* Draft notes */
+  .draft-notes{border-top:1px dashed var(--line);padding:2.25rem 0}
+  .draft-box{border:1.5px dashed color-mix(in srgb, var(--amber-dark) 60%, var(--line));background:var(--amber-soft);border-radius:var(--radius);padding:1.4rem 1.5rem}
+  .draft-box h3{font-size:1.3rem;margin-bottom:.5rem}
+  .draft-box p,.draft-box li{color:var(--ink-2);font-size:.97rem}
+  .draft-box ul{margin:.6rem 0 0;padding-left:1.2rem;display:grid;gap:.3rem}
+
+  footer{background:var(--bg-dark);color:var(--on-dark-2);padding:2.5rem 0}
+  .footer-inner{display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:space-between;align-items:flex-start}
+  .footer-inner .brand-name{color:#fff}
+  .footer-inner a{color:var(--on-dark);font-weight:600}
+  .footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.75rem;padding-top:1.25rem;font-size:.9rem;display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-between}
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2rem}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="RMW Power Plus — home">
+      <span class="brand-logo"><img src="assets/rmw-logo.jpg" alt="RMW Power Plus" width="511" height="285" /></span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#area">Service area</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-amber header-cta" href="tel:+61417399929">Call Rob · 0417 399 929</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#area">Service area</a>
+    <a href="#contact">Contact</a>
+    <a href="tel:+61417399929">Call Rob: 0417 399 929</a>
+    <a href="mailto:rob@rmwpowerplus.com.au">Email: rob@rmwpowerplus.com.au</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="status-pill"><span class="status-dot"></span> 24-hour service · 7 days a week</span>
+        <h1>An old-school sparkie in <em>Mandurah</em></h1>
+        <p class="hero-lede">I'm Robert — an electrical contractor since 1979, first licensed in Victoria and in WA since 2007. RMW Power Plus is my owner-operated business in Halls Head since 2007: no call centre, no sales pitch, just old-school service — you deal direct with the sparkie who does the work, day or night.</p>
+        <div class="hero-actions">
+          <a class="btn btn-amber" href="tel:+61417399929">Call Rob — 0417 399 929</a>
+          <a class="btn btn-ghost" href="#contact">Ask about a job</a>
+          <a class="btn btn-ghost" href="#services">See what I do</a>
+        </div>
+        <ul class="hero-points">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Electrical contractor since 1979</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Owner-operated in Halls Head since 2007</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> WA Contractor Licence 8573 · Fully insured</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> 24hr service, 7 days a week</li>
+        </ul>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/hero-install.jpg" alt="Electrician on a ladder fitting a ceiling downlight in a home" />
+        <div class="hero-card">
+          <span class="bolt" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4.5 13.5H11L9.8 22 19 10h-6.5L13 2z"/></svg></span>
+          <div>
+            <strong>Straightforward, tidy work</strong>
+            <p>Quotes before work starts, the job left clean, and everything tested and certified as required in WA.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="trust">
+      <div class="wrap trust-inner">
+        <div class="trust-item"><b>Since <i>1979</i></b><span>An electrical contractor since 1979 — experience you can't buy off a shelf</span></div>
+        <div class="trust-item"><b>Licence <i>8573</i></b><span>WA Electrical Contractor Licence 8573 (WA since 2007) — fully insured</span></div>
+        <div class="trust-item"><b>24hr <i>·</i> 7 days</b><span>Round-the-clock service, including out-of-hours emergencies</span></div>
+        <div class="trust-item"><b>Western <i>Power</i></b><span>Experienced in out-of-hours emergency restorations &amp; shutdowns</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Services</span>
+        <h2>What I can help with</h2>
+        <p>Everyday electrical work for homes and small businesses around Mandurah — plus 24-hour emergency call-outs, 7 days a week. If it's on this list, get in touch — if it's not, ask anyway and I'll tell you straight if it's not for me.</p>
+      </div>
+      <div class="service-list">
+        <div class="service-row">
+          <span class="service-num">01</span>
+          <h3>24hr emergency &amp; Western Power work</h3>
+          <p>Out-of-hours emergency call-outs, 24 hours a day, 7 days a week — loss of power, dangerous faults and storm damage. Experienced with Western Power out-of-hours emergency restorations, shutdowns and related network work.</p>
+        </div>
+        <div class="service-row">
+          <span class="service-num">02</span>
+          <h3>Lighting &amp; downlights</h3>
+          <p>LED downlights, pendant and feature lighting, outdoor and garden lighting, and replacement of faulty or flickering fittings — including retail and commercial track lighting.</p>
+        </div>
+        <div class="service-row">
+          <span class="service-num">03</span>
+          <h3>Ceiling fans</h3>
+          <p>Supply advice, installation and replacement of ceiling fans — with or without lights and remotes — for bedrooms, living areas and alfrescos.</p>
+        </div>
+        <div class="service-row">
+          <span class="service-num">04</span>
+          <h3>Power points &amp; switches</h3>
+          <p>Extra power points, USB outlets, new light switches, dimmers, and moving or replacing damaged fittings. Neat cavity and eave cable runs for new switch positions.</p>
+        </div>
+        <div class="service-row">
+          <span class="service-num">05</span>
+          <h3>Fault finding &amp; repairs</h3>
+          <p>Tripping safety switches, dead circuits, faulty lights and intermittent faults — traced, explained in plain terms, and repaired.</p>
+        </div>
+        <div class="service-row">
+          <span class="service-num">06</span>
+          <h3>Switchboards &amp; safety switches</h3>
+          <p>Switchboard checks and upgrades, RCD / safety switch testing and replacement, and smoke alarm compliance checks for WA homes.</p>
+        </div>
+        <div class="service-row">
+          <span class="service-num">07</span>
+          <h3>Test &amp; tag + business maintenance</h3>
+          <p>Test and tag for workplaces, plus ongoing electrical maintenance and lighting repairs for shops and small commercial premises.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="about-photo">
+        <img src="assets/switchboard.jpg" alt="Electrician testing a switchboard with a multimeter" />
+      </div>
+      <div class="about-copy">
+        <span class="kicker">About</span>
+        <h2>Old-school sparkie, contractor since 1979</h2>
+        <p>RMW Power Plus is my <strong>owner-operated business in Halls Head since 2007</strong> — I'm Robert, an <strong>old-school sparkie</strong> and electrical contractor based in <strong>Halls Head, Western Australia</strong>. I've been an <strong>electrical contractor since 1979</strong> — I was <strong>licensed in Victoria until 2007</strong>, when I moved to WA. I now hold <strong>WA Electrical Contractor Licence 8573</strong>, and the business is <strong>fully insured</strong>.</p>
+        <p>Over those years I've done the lot: household repairs and ceiling fans, retail lighting fit-outs, workplace test and tag — and out-of-hours work with <strong>Western Power</strong>, including <strong>emergency restorations and shutdowns</strong> when the power's down and it can't wait until morning. These days I'm semi-retired and not running a crew, but I still offer a <strong>24-hour service, 7 days a week</strong> — and every job I take on, I do myself, properly.</p>
+        <ul class="about-list">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Electrical contractor since 1979 — licensed in Victoria until 2007</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> WA Electrical Contractor Licence 8573, fully insured</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Owner-operated in Halls Head since 2007</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Western Power out-of-hours emergency restorations &amp; shutdowns</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> You deal with me directly — no office, no middleman</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Work tested and left safe, tidy and compliant</li>
+        </ul>
+        <figure class="member-badge about-badge" style="margin-left:0;margin-right:0;margin-bottom:0">
+          <img src="assets/master-electricians-member.jpg" alt="Master Electricians Member" width="1160" height="328" />
+          <figcaption>Member of Master Electricians Australia.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">How it works</span>
+        <h2>Booked work &amp; 24hr emergencies</h2>
+        <p>Day-to-day jobs are booked by arrangement, the old-fashioned way. Emergencies are different — if it's urgent and out of hours, get in touch straight away, any time, 7 days a week.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="step-num">1</span>
+          <h3>Get in touch</h3>
+          <p>Call Rob on <a href="tel:+61417399929" style="color:var(--amber);font-weight:700">0417 399 929</a>, or send an email describing the job — what it is, where you are, and a photo if it helps. For an out-of-hours emergency, call any time, or say so in the email subject line and I'll get back to you as soon as I can.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">2</span>
+          <h3>Quote &amp; a time</h3>
+          <p>For most jobs I'll quote upfront or come and look first. Then we agree a day and time that suits us both — no vague "sometime Tuesday" windows.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">3</span>
+          <h3>Job done, tidy finish</h3>
+          <p>I do the work myself, test everything, clean up after myself, and invoice once the job's complete. Simple as that.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AREA -->
+  <section id="area">
+    <div class="wrap area-grid">
+      <div>
+        <span class="kicker">Service area</span>
+        <h2>Mandurah &amp; the Peel region</h2>
+        <p style="color:var(--ink-2);margin-top:.7rem">Based in Halls Head, I work locally around Mandurah. Keeping it local keeps travel down and means I can get to most jobs without a fuss.</p>
+        <ul class="chips">
+          <li class="core">Halls Head</li>
+          <li class="core">Mandurah</li>
+          <li>Falcon</li>
+          <li>Erskine</li>
+          <li>Dudley Park</li>
+          <li>Greenfields</li>
+          <li>Meadow Springs</li>
+          <li>San Remo</li>
+          <li>Lakelands</li>
+          <li>Port Bouvard</li>
+          <li>Wannanup</li>
+          <li>Pinjarra</li>
+        </ul>
+        <p style="color:var(--muted);margin-top:1rem;font-size:.95rem">Just outside the list? Ask — for the right job I'll travel a bit further.</p>
+      </div>
+      <figure class="area-photo" style="margin:0">
+        <img src="assets/mandurah.webp" alt="Aerial view of the Mandurah estuary and waterways, Western Australia" />
+        <figcaption>Mandurah estuary, Western Australia.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Contact</span>
+        <h2>Ask about a job</h2>
+        <p>Call Rob on <strong>0417 399 929</strong>, or email me. Tell me what the job is and which suburb you're in, and I'll get back to you. For an out-of-hours emergency, calling is quickest — any time, 7 days a week.</p>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <div class="contact-direct" style="margin-top:0">
+            <div class="direct-card">
+              <span>Call Rob</span>
+              <a href="tel:+61417399929">0417 399 929</a>
+              <p>Tap to call — 24-hour service, 7 days a week, including out-of-hours emergencies.</p>
+            </div>
+            <div class="direct-card">
+              <span>Email</span>
+              <a href="mailto:rob@rmwpowerplus.com.au">rob@rmwpowerplus.com.au</a>
+              <p>Best for job enquiries — attach a photo of the job if you can.</p>
+            </div>
+            <div class="direct-card">
+              <span>Based in</span>
+              <a href="#area" style="text-decoration:none">Halls Head, Mandurah WA</a>
+              <p>Owner-operated in Halls Head since 2007. Serving Mandurah and the Peel region, by arrangement.</p>
+            </div>
+            <div class="direct-card">
+              <span>Licence &amp; insurance</span>
+              <p style="font-size:1.05rem;color:var(--ink);font-weight:600;margin-top:.15rem">WA Electrical Contractor Licence 8573 · Fully insured</p>
+              <p>Electrical contractor since 1979 — licensed in Victoria until 2007, WA Licence 8573 since moving to WA. Fully insured.</p>
+              <figure class="member-badge" style="margin-left:0;margin-right:0;margin-bottom:0">
+                <img src="assets/master-electricians-member.jpg" alt="Master Electricians Member" width="1160" height="328" />
+                <figcaption>Member of Master Electricians Australia.</figcaption>
+              </figure>
+            </div>
+            <div class="direct-card">
+              <span>Availability</span>
+              <p style="font-size:1.05rem;color:var(--ink);font-weight:600;margin-top:.15rem">24-hour service, 7 days a week</p>
+              <p>Including out-of-hours emergencies. Experienced with Western Power emergency restorations and shutdowns. For a network fault or hazard, you can also contact Western Power on 13 13 51.</p>
+            </div>
+          </div>
+        </div>
+        <form class="enquiry" id="enquiryForm">
+          <h3>Send an enquiry</h3>
+          <p>Fill this in and it will open in your email app, addressed to me and ready to send.</p>
+          <div class="form-row">
+            <div class="field">
+              <label for="fName">Your name</label>
+              <input id="fName" name="name" type="text" autocomplete="name" required placeholder="e.g. Jane Smith" />
+            </div>
+            <div class="field">
+              <label for="fSuburb">Suburb</label>
+              <input id="fSuburb" name="suburb" type="text" autocomplete="address-level2" placeholder="e.g. Halls Head" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="fType">Type of job</label>
+            <select id="fType" name="type">
+              <option>Emergency / out of hours</option>
+              <option>Lighting / downlights</option>
+              <option>Ceiling fan</option>
+              <option>Power point / switch</option>
+              <option>Fault finding / repair</option>
+              <option>Switchboard / safety switch</option>
+              <option>Test &amp; tag / business maintenance</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fMsg">Tell me about the job</label>
+            <textarea id="fMsg" name="message" required placeholder="What needs doing? Anything I should know before quoting?"></textarea>
+          </div>
+          <button type="submit" class="btn btn-amber" style="width:100%">Open in my email app</button>
+          <p class="form-note">No account, no spam list — this simply drafts an email to rob@rmwpowerplus.com.au from your own email app.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- DRAFT NOTES FOR ROBERT -->
+  <div class="draft-notes">
+    <div class="wrap">
+      <div class="draft-box">
+        <h3>Draft notes — for Robert (not part of the live site)</h3>
+        <p>Updated draft — now with the old-school sparkie story, electrical contractor since 1979 (licensed in Victoria until 2007, in WA since 2007 — the WA licence is not since 1979), RMW Power Plus as your owner-operated business in Halls Head since 2007, WA licence 8573, fully insured, Western Power emergency experience, 24hr / 7-day service and your phone number. Before it goes live on rmwpowerplus.com.au, it's worth confirming or adding:</p>
+        <ul>
+          <li><strong>Phone number</strong> — done: 0417 399 929 is now shown as a tap-to-call link in the header, hero, how-it-works and contact sections, and the footer.</li>
+          <li><strong>Licence history</strong> — corrected: the site now says electrical contractor since 1979, licensed in Victoria until 2007 when you came to WA, and WA Licence 8573 since then — not WA-licensed since 1979. Licence 8573 is shown in the hero, about and contact sections, and the footer.</li>
+          <li><strong>Logos</strong> — done: your RMW Power Plus logo is now the site logo in the header, and the Master Electricians Member badge sits with the licence and insurance details in the About and Contact sections.</li>
+          <li><strong>Services &amp; suburbs</strong> — tell me anything to add, remove or reword.</li>
+          <li><strong>Photos</strong> — done: you checked the "work" folder on your laptop and there were no pics good enough to use, so the site keeps the stock photos.</li>
+          <li><strong>Hosting</strong> — this page can be hosted free; your only ongoing cost stays the domain renewal. Your home computer doesn't need to be the server.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-inner">
+      <div>
+        <span class="brand-name">RMW <span style="color:var(--amber)">Power Plus</span></span>
+        <p style="margin-top:.4rem;max-width:26rem">Old-school electrical contractor — Halls Head, Mandurah, Western Australia. Owner-operated in Halls Head since 2007 · Electrical contractor since 1979 (Victoria to 2007, WA since 2007) · WA Contractor Licence 8573 · Fully insured · 24hr service, 7 days a week.</p>
+      </div>
+      <div>
+        <p><a href="tel:+61417399929">Call Rob: 0417 399 929</a></p>
+        <p style="margin-top:.4rem"><a href="mailto:rob@rmwpowerplus.com.au">rob@rmwpowerplus.com.au</a></p>
+        <p style="margin-top:.4rem"><a href="#services">Services</a> &nbsp;·&nbsp; <a href="#about">About</a> &nbsp;·&nbsp; <a href="#area">Service area</a> &nbsp;·&nbsp; <a href="#contact">Contact</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> RMW Power Plus. All rights reserved.</span>
+      <span>WA Electrical Contractor Licence 8573 · Fully insured · Draft website — December 2026</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var btn = document.getElementById('menuBtn');
+    var nav = document.getElementById('mobileNav');
+    if(btn && nav){
+      btn.addEventListener('click', function(){
+        var open = nav.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      });
+      nav.addEventListener('click', function(e){
+        if(e.target.closest('a')){ nav.classList.remove('open'); btn.setAttribute('aria-expanded','false'); }
+      });
+    }
+    var form = document.getElementById('enquiryForm');
+    if(form){
+      form.addEventListener('submit', function(e){
+        e.preventDefault();
+        var name = document.getElementById('fName').value.trim();
+        var suburb = document.getElementById('fSuburb').value.trim();
+        var type = document.getElementById('fType').value;
+        var msg = document.getElementById('fMsg').value.trim();
+        var subject = 'Website enquiry — ' + type + (suburb ? ' (' + suburb + ')' : '');
+        var body = 'Hi Rob,\n\n' + msg + '\n\nName: ' + name + (suburb ? '\nSuburb: ' + suburb : '') + '\nJob type: ' + type + '\n\n(Sent from the RMW Power Plus website)';
+        window.location.href = 'mailto:rob@rmwpowerplus.com.au?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      });
+    }
+    var y = document.getElementById('year');
+    if(y){ y.textContent = new Date().getFullYear(); }
+  })();
+</script>
+</body>
+</html>
